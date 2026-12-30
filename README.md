@@ -4,6 +4,22 @@
 
 Voxmora is a self-hosted, cross-industry lead intelligence and website receptionist platform. It provides a browser-based voice and text demo with real persisted request records, rather than simulated bookings.
 
+## Python v2 — recommended agentic runtime
+
+Voxmora now also runs on **Python + FastAPI + LangGraph**. The existing dashboard and embed widget work with either backend. The Python edition adds real agent graphs, optional PostgreSQL, WebSocket turns and opt-in local Whisper transcription.
+
+```bash
+python -m venv .venv
+# Activate your virtual environment, then:
+pip install -r python/requirements.txt
+cp python/.env.example .env
+python python/app.py
+```
+
+Open **http://localhost:8000**. On Windows use `Copy-Item python/.env.example .env`; if you already have an .env, review and update it rather than overwriting it. See the [Python v2 quickstart, architecture, and limitations](python/README.md).
+
+The sections below document the original Node.js runtime, retained for compatibility.
+
 ## What you can build
 
 | Step | Workflow |
