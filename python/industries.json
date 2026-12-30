@@ -1,0 +1,122 @@
+{
+  "real-estate": {
+    "name": "Real estate",
+    "intent": "Property viewing",
+    "services": [
+      "Property enquiries",
+      "Site visits",
+      "Buyer callbacks"
+    ],
+    "intro": "Looking for your next property?",
+    "keywords": "real estate agents",
+    "question": "I can help with property enquiries, arrange a site visit, or request a callback."
+  },
+  "healthcare": {
+    "name": "Healthcare",
+    "intent": "Consultation",
+    "services": [
+      "Clinic information",
+      "Appointment scheduling",
+      "Reception callbacks"
+    ],
+    "intro": "How can we assist with your visit?",
+    "keywords": "clinics",
+    "question": "I can help arrange a non-emergency appointment or connect you with reception. I cannot provide medical advice."
+  },
+  "automotive": {
+    "name": "Automotive",
+    "intent": "Service appointment",
+    "services": [
+      "Test drives",
+      "Vehicle servicing",
+      "Sales enquiries"
+    ],
+    "intro": "Ready to talk about your vehicle?",
+    "keywords": "car dealerships",
+    "question": "I can schedule a service visit, request a test drive, or arrange a callback."
+  },
+  "education": {
+    "name": "Education",
+    "intent": "Admissions consultation",
+    "services": [
+      "Admissions enquiries",
+      "Campus visits",
+      "Counselling appointments"
+    ],
+    "intro": "Let’s find your next learning opportunity.",
+    "keywords": "training institutes",
+    "question": "I can arrange an admissions consultation, campus visit, or callback."
+  },
+  "hospitality": {
+    "name": "Hospitality",
+    "intent": "Reservation enquiry",
+    "services": [
+      "Reservation enquiries",
+      "Event enquiries",
+      "Guest callbacks"
+    ],
+    "intro": "How can we make your visit special?",
+    "keywords": "hotels",
+    "question": "I can arrange a reservation enquiry or ask our team to call you. I cannot confirm room availability."
+  },
+  "retail": {
+    "name": "Retail & e-commerce",
+    "intent": "Product consultation",
+    "services": [
+      "Product enquiries",
+      "Store visits",
+      "Support callbacks"
+    ],
+    "intro": "How can we help you today?",
+    "keywords": "retail stores",
+    "question": "I can arrange a product consultation, store visit, or callback."
+  },
+  "professional-services": {
+    "name": "Professional services",
+    "intent": "Introductory consultation",
+    "services": [
+      "Service enquiries",
+      "Consultation booking",
+      "Client callbacks"
+    ],
+    "intro": "Let’s connect you with the right team.",
+    "keywords": "professional service firms",
+    "question": "I can arrange an introductory consultation or callback. I cannot provide legal, tax or financial advice."
+  },
+  "home-services": {
+    "name": "Home services",
+    "intent": "Service visit",
+    "services": [
+      "Service enquiries",
+      "Technician visit requests",
+      "Callback requests"
+    ],
+    "intro": "Need help at home?",
+    "keywords": "home service companies",
+    "question": "I can arrange a service consultation or request a callback."
+  },
+  "finance": {
+    "name": "Financial services",
+    "intent": "Introductory appointment",
+    "services": [
+      "General information",
+      "Advisor appointments",
+      "Callback requests"
+    ],
+    "intro": "Let’s connect you with an advisor.",
+    "keywords": "financial advisors",
+    "question": "I can schedule a general consultation or callback. I cannot give financial advice or collect account details."
+  },
+  "other": {
+    "name": "Other business",
+    "intent": "Appointment",
+    "services": [
+      "General enquiries",
+      "Appointments",
+      "Callbacks"
+    ],
+    "intro": "How can we assist you today?",
+    "keywords": "local businesses",
+    "question": "I can arrange an appointment or callback."
+  }
+}
