@@ -1,0 +1,13 @@
+{
+  "name": "voxmora-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cross-industry lead intelligence and embeddable voice receptionist",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check public/dashboard.js && node --check public/receptionist.js && node --check public/widget.js"
+  }
+}
